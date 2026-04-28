@@ -1,20 +1,30 @@
-# 👋 Hi, I'm Yuuna!
+# 👋 はじめまして！
 
-## 🌱 About Me
-- ペット健康管理アプリ作ってます
-- Java / Spring Boot 勉強中
+宮城県登米市を拠点に、Javaエンジニアを目指して学習中です。  
+職業訓練校でWebアプリ開発の基礎からSpring Bootを使った実装まで習得しました。  
+チームでの開発経験を積みながら、着実にスキルアップしています。
 
-## 💻 Skills
-- Java
-- HTML / CSS
-- JavaScript
+---
 
-## 📌 Now Working On
-- カレンダー機能
-- 健康記録機能
+## 🛠 技術スタック
 
-## 📫 Contact
-- GitHub: https://github.com/Chiba-Yuuna
+| カテゴリ | 技術 |
+|--------|------|
+| バックエンド | Java / Spring Boot |
+| フロントエンド | HTML / CSS / Thymeleaf |
+| データベース | MySQL / H2 |
+| バージョン管理 | Git / GitHub |
+| ツール | IntelliJ IDEA / Maven |
+
+---
+
+## 🐾 制作物
+
+### 🐶 動物管理アプリ（animal-app）
+- Spring Boot + H2データベース構成のWebアプリ
+- ペットのプロフィール・健康記録の登録・管理機能
+- ユーザー認証・ロール管理機能を実装
+- 👉 [リポジトリを見る](https://github.com/shiroendo/new_project)
 
 
 <!--
