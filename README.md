@@ -1,4 +1,21 @@
-## Hi there 👋
+# 👋 Hi, I'm Yuuna!
+
+## 🌱 About Me
+- ペット健康管理アプリ作ってます
+- Java / Spring Boot 勉強中
+
+## 💻 Skills
+- Java
+- HTML / CSS
+- JavaScript
+
+## 📌 Now Working On
+- カレンダー機能
+- 健康記録機能
+
+## 📫 Contact
+- GitHub: https://github.com/Chiba-Yuuna
+
 
 <!--
 **Chiba-Yuuna/chiba-yuuna** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
